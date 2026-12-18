@@ -23,7 +23,7 @@ const RANK_PRESETS = [
 const RELEASES = {
   Eddy: '2024-04-04', Lidia: '2024-07-25', Heihachi: '2024-10-03', Clive: '2024-12-20',
   Anna: '2025-04-01', Fahkumram: '2025-07-07', 'Armor King': '2025-10-16', 'Miary Zo': '2025-12-04',
-  Kunimitsu: '2026-06-01', Bob: '2026-08-19',
+  Kunimitsu: '2026-06-01', Bob: '2026-08-19', 'Roger Jr.': '2026-11-12',
 };
 // Release hype and players still learning the character distort pick rate, lift and win rate for a while.
 const NEW_CHARACTER_DAYS = 60;
@@ -55,4 +55,4 @@ function formatVersion(v) {
   return `${Number(s.slice(0, 1))}.${s.slice(1, 3)}.${s.slice(3, 5)}`;
 }
 
-function slug(name) { return name.toLowerCase().replace(/[^a-z0-9]+/g, '-'); }
+function slug(name) { return name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); }
